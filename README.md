@@ -4,7 +4,7 @@ You are an expert full-stack software architect, senior UI/UX designer, and AI e
 
 Build a COMPLETE production-quality SaaS web application named:
 
-"ResumeIQ – AI Resume Analyzer & ATS Score Calculator"
+"Resuvexa – AI Resume Analyzer & ATS Score Calculator"
 
 Do NOT create a simple landing page or prototype.
 
