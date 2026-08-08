@@ -1,4 +1,4 @@
-# ResumeIQ Pro
+# Resuvexa
 
 You are an expert full-stack software architect, senior UI/UX designer, and AI engineer.
 
